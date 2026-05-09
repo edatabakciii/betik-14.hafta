@@ -1,0 +1,31 @@
+1.KISIM : 
+
+a= ['hurlika', 'gonca','nasiba','gulsenem']
+for (let i=0;i<a.length;i++){
+console.log(a[i]);
+alert(i);
+}
+
+ekran çıktısı = 0 1 2 
+
+2.KISIM :
+
+x=prompt('isim giriniz');
+
+if (x=='gulsenem') {
+for (let i=0; i<x.length; i++){
+
+alert(x[i]);
+}
+
+
+} else if (x=='hurlika') {
+str=""
+for (let i=0; i<x.length; i++){
+str+=x[i]
+alert(str);
+  
+} } else {
+  alert('yanlıs secim');
+}
+çıktıda : gulsenem harfleri tek tek veriyo . Hurlika da 1 arttırarak yani h hu hur gibi
