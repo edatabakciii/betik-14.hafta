@@ -29,3 +29,25 @@ alert(str);
   alert('yanlıs secim');
 }
 çıktıda : gulsenem harfleri tek tek veriyo . Hurlika da 1 arttırarak yani h hu hur gibi
+
+3. KISIM :
+
+x=prompt('isim giriniz');
+
+if (x=='gulsenem') {
+for (let i=0; i<x.length; i++){
+
+alert(x[i]);
+}
+
+
+} else if (x=='hurlika') {
+str="";
+for (let i= x.length -1; i>=; i--){
+str+=x[i]
+alert(str);
+  
+} } else {
+  alert('yanlıs secim');
+}
+çıktısı : hurlikayı tersten yazıyo 
